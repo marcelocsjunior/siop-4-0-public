@@ -1,0 +1,6 @@
+Equipamento,Tipo_Maquina,Temperatura_C,Vibracao_mm_s,Horas_Operacao,Custo_Parada_Hora
+Torno CNC Alpha,Torno,65,1.2,4500,15000
+Compressor de Ar G1,Compressor,88,5.1,11000,5000
+Esteira Transportadora B,Esteira,45,0.8,2000,20000
+Motor de Inducao M4,Motor,92,6.1,15000,8000
+Bomba Centrifuga P2,Bomba,78,3.4,8200,6500
